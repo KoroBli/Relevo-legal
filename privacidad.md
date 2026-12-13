@@ -1,6 +1,6 @@
 # Política de privacidad de Relevo
 
-Última actualización: 7 de noviembre de 2026. Esta política describe la edición de Relevo preparada para Microsoft Store.
+Última actualización: 13 de diciembre de 2026. Esta política describe la edición de Relevo preparada para Microsoft Store.
 
 ## Quién mantiene el proyecto
 
@@ -8,7 +8,7 @@ El proyecto se mantiene mediante la cuenta de GitHub [KoroBli](https://github.co
 
 ## Información guardada en el equipo
 
-Relevo guarda localmente las anotaciones y el histórico de cambios, los ajustes de copias y un borrador de anotación. No requiere cuentas, nombres ni contraseñas de trabajadores y no atribuye las acciones a personas. Las actualizaciones conservan los registros anteriores, incluidos los turnos registrados en versiones previas. Desde la versión 0.3.0 no es necesario iniciar turnos.
+Relevo guarda localmente las anotaciones, Directrices, abonados y el histórico de cambios, los ajustes de copias y los borradores. La tabla de Abonados puede contener nombres, fechas, importes de fianzas y comentarios introducidos por quien utiliza la aplicación. No requiere cuentas, nombres ni contraseñas de trabajadores y no atribuye las acciones a personas. Las actualizaciones conservan los registros anteriores, incluidos los turnos registrados en versiones previas. Desde la versión 0.3.0 no es necesario iniciar turnos.
 
 El contenido lo decide quien utiliza la agenda y puede contener datos personales si se introducen. Evita incluir nombres, matrículas u otros datos personales innecesarios. La organización que utilice la agenda decide qué información registra, quién accede al equipo y durante cuánto tiempo necesita conservarla.
 
@@ -17,6 +17,10 @@ El contenido lo decide quien utiliza la agenda y puede contener datos personales
 La aplicación no envía el contenido de la agenda ni sus copias al mantenedor del proyecto. No incorpora anuncios, analítica, telemetría propia ni llamadas a servicios de inteligencia artificial. El trabajo diario funciona sin Internet.
 
 La instalación y las actualizaciones de la edición Store se gestionan a través de Microsoft Store. El tratamiento realizado por Microsoft se rige por la [Declaración de privacidad de Microsoft](https://privacy.microsoft.com/es-es/privacystatement). Abrir la página de actualizaciones no envía el contenido de la agenda al proyecto.
+
+## Importación y exportación
+
+Puedes importar abonados desde un CSV elegido en tu equipo y exportar a Excel las filas que cumplen los filtros activos. La lectura y generación de archivos se realiza localmente. El mantenedor no recibe esos archivos. Su contenido y protección dependen de la ubicación elegida; si se guardan en una carpeta sincronizada por otra herramienta, se aplican las comunicaciones y condiciones de esa herramienta.
 
 ## Copias de seguridad
 
@@ -30,7 +34,7 @@ Los datos se guardan en el perfil del usuario de Windows. La aplicación no ofre
 
 ## Conservación y eliminación
 
-Las tareas permanecen pendientes hasta completarse. Desde la versión 0.3.0 las notas se muestran en el día natural de creación y el siguiente, según Europe/Madrid, y después pasan al histórico. Las tareas completadas se agrupan por su día de resolución. En versiones anteriores los avisos pasaban al histórico a las 168 horas. Completar o archivar no elimina el contenido: el histórico y la auditoría se conservan sin purga automática.
+Las tareas permanecen pendientes hasta completarse. Desde la versión 0.3.0 las notas se muestran en el día natural de creación y el siguiente, según Europe/Madrid, y después pasan al histórico. Las tareas completadas se agrupan por su día de resolución. En versiones anteriores los avisos pasaban al histórico a las 168 horas. Completar o archivar no elimina el contenido: el histórico y la auditoría se conservan sin purga automática. El borrado manual con confirmación retira tarjetas, Directrices y abonados de la interfaz, pero conserva sus registros e instantáneas de auditoría en la base local. No equivale a borrar definitivamente esos datos del disco; una copia anterior también puede contenerlos.
 
 Para eliminar todos los datos locales, cierra la aplicación y utiliza las opciones de restablecimiento o desinstalación de Windows. Conserva antes una copia externa si necesitas recuperar la agenda. Las copias externas y los rescates previos a una restauración deben eliminarse por separado en su ubicación. Restaurar una copia puede recuperar información que contenga y reemplazar cambios posteriores.
 
