@@ -1,6 +1,6 @@
 # Política de privacidad de Relevo
 
-Última actualización: 13 de diciembre de 2026. Esta política describe la edición de Relevo preparada para Microsoft Store.
+Última actualización: 21 de diciembre de 2026. Esta política describe la edición de Relevo preparada para Microsoft Store.
 
 ## Quién mantiene el proyecto
 
@@ -8,7 +8,7 @@ El proyecto se mantiene mediante la cuenta de GitHub [KoroBli](https://github.co
 
 ## Información guardada en el equipo
 
-Relevo guarda localmente las anotaciones, Directrices, abonados y el histórico de cambios, los ajustes de copias y los borradores. La tabla de Abonados puede contener nombres, fechas, importes de fianzas y comentarios introducidos por quien utiliza la aplicación. No requiere cuentas, nombres ni contraseñas de trabajadores y no atribuye las acciones a personas. Las actualizaciones conservan los registros anteriores, incluidos los turnos registrados en versiones previas. Desde la versión 0.3.0 no es necesario iniciar turnos.
+Relevo guarda localmente las anotaciones, Directrices, abonados y el histórico de cambios, los ajustes de copias y los borradores. La tabla de Abonados puede contener nombres, fechas, importes de fianzas y comentarios introducidos por quien utiliza la aplicación. El módulo de Vehículos guarda el catálogo de matrículas, marcas y modelos y las observaciones diarias de estado y comentarios. No requiere cuentas, nombres ni contraseñas de trabajadores y no atribuye las acciones a personas. Las actualizaciones conservan los registros anteriores, incluidos los turnos registrados en versiones previas. Desde la versión 0.3.0 no es necesario iniciar turnos.
 
 El contenido lo decide quien utiliza la agenda y puede contener datos personales si se introducen. Evita incluir nombres, matrículas u otros datos personales innecesarios. La organización que utilice la agenda decide qué información registra, quién accede al equipo y durante cuánto tiempo necesita conservarla.
 
@@ -20,7 +20,7 @@ La instalación y las actualizaciones de la edición Store se gestionan a travé
 
 ## Importación y exportación
 
-Puedes importar abonados desde un CSV elegido en tu equipo y exportar a Excel las filas que cumplen los filtros activos. La lectura y generación de archivos se realiza localmente. El mantenedor no recibe esos archivos. Su contenido y protección dependen de la ubicación elegida; si se guardan en una carpeta sincronizada por otra herramienta, se aplican las comunicaciones y condiciones de esa herramienta.
+Puedes importar abonados desde un CSV elegido en tu equipo y exportar a Excel las filas que cumplen los filtros activos. La lectura y generación de archivos se realiza localmente. El mantenedor no recibe esos archivos. Puedes copiar una lista o informe de vehículos como imagen al portapapeles de Windows para pegarla en otra aplicación. Relevo no la envía automáticamente; quien la utiliza elige si comparte la imagen y con quién. Su contenido y protección dependen de la ubicación elegida; si se guardan en una carpeta sincronizada por otra herramienta, se aplican las comunicaciones y condiciones de esa herramienta.
 
 ## Copias de seguridad
 
